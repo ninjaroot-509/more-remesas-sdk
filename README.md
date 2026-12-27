@@ -418,3 +418,9 @@ Released under the [MIT License](LICENSE).
 © 2025 **Stanley Castin (n1n24)** — Haiti on fire 🇭🇹🔥
 
 ---
+
+## Offline package check
+
+Build with `python -m build`, install the wheel in a clean environment and run
+`python -m pytest -q tests`. The interactive `test_sdk.py` client is separate
+and must not be run against a live provider as part of CI.
